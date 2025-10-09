@@ -1,0 +1,20 @@
+{
+  "name": "decentralised-access-management-system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Naina-Coder123/Decentralised-Access-Management-System.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Naina-Coder123/Decentralised-Access-Management-System/issues"
+  },
+  "homepage": "https://github.com/Naina-Coder123/Decentralised-Access-Management-System#readme"
+}
